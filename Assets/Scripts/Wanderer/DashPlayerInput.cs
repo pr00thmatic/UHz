@@ -31,9 +31,11 @@ public class DashPlayerInput : MonoBehaviour
 
     private void HandleInput (InputAction.CallbackContext context)
     {
-        dash.TryDash(new Vector3[] { transform.position,
-                                     transform.position + dash.Settings.Distance * motion.ImmediateNonZeroDirection });
-        latestCommandedDash = dash.CurrentDashId;
-        lastReadDirection = motion.ImmediateNonZeroDirection;
+        if (dash.TryDash(new Vector3[] { transform.position,
+                                         transform.position + dash.Settings.Distance * motion.ImmediateNonZeroDirection }))
+        {
+            latestCommandedDash = dash.CurrentDashId;
+            lastReadDirection = motion.ImmediateNonZeroDirection;
+        }
     }
 }
