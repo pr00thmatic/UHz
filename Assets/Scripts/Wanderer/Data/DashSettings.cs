@@ -5,7 +5,7 @@ using UnityEngine.InputSystem;
 public class DashSettings : ScriptableObject {
     [SerializeField] private InputActionReference input;
 
-    [field: SerializeField] public float DirectionReadGraceTime { get; private set; }
+    [field: SerializeField] public float DirectionReadGraceNormalizedTime { get; private set; }
     [field: SerializeField] public float Distance { get; private set; }
     [field: SerializeField] public float Duration { get; private set; }
     [field: SerializeField] public float Cooldown { get; private set; }

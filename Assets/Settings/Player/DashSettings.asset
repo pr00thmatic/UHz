@@ -13,7 +13,7 @@ MonoBehaviour:
   m_Name: DashSettings
   m_EditorClassIdentifier: 
   input: {fileID: 1120369429361536294, guid: 052faaac586de48259a63d0c4782560b, type: 3}
-  <DirectionReadGraceTime>k__BackingField: 0.1
+  <DirectionReadGraceNormalizedTime>k__BackingField: 0.75
   <Distance>k__BackingField: 15
   <Duration>k__BackingField: 0.2
   <Cooldown>k__BackingField: 0.5
@@ -30,14 +30,14 @@ MonoBehaviour:
       inWeight: 0
       outWeight: 0.1828664
     - serializedVersion: 3
-      time: 0.3029624
-      value: 0.8953719
-      inSlope: 0.31471506
-      outSlope: 0.31471506
+      time: 0.30157736
+      value: 0.8034179
+      inSlope: 1.0262935
+      outSlope: 1.0262935
       tangentMode: 0
       weightedMode: 0
       inWeight: 0.33333334
-      outWeight: 0.08397457
+      outWeight: 0.08182494
     - serializedVersion: 3
       time: 1
       value: 1
